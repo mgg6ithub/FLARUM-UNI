@@ -1,0 +1,175 @@
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+Setup plugins...
+Collect file inventory...
+Scan files for: info, packages, licenses, copyrights with 4 process(es)...
+
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+Inconsistent Package cache: rebuilding index.
+ERROR: Failed to load package cache (the file may be corrupted ?).
+Please delete "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/data/cache/package_patterns_index/index_cache" and retry.
+If the problem persists, copy this error message and submit a bug report at https://github.com/nexB/scancode-toolkit/issues/
+Traceback (most recent call last):
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 256, in load_cache_file
+    return pickle.load(lfc)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 544, in _parse
+    code = _escape(source, this, state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 443, in _escape
+    raise source.error("bad escape %s" % escape, len(escape))
+re.error: bad escape \z at position 27
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 93, in load_or_build
+    return load_cache_file(cache_file)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 264, in load_cache_file
+    raise Exception(msg) from e
+Exception: ERROR: Failed to load package cache (the file may be corrupted ?).
+Please delete "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/data/cache/package_patterns_index/index_cache" and retry.
+If the problem persists, copy this error message and submit a bug report at https://github.com/nexB/scancode-toolkit/issues/
+
+Inconsistent Package cache: rebuilding index.
+ERROR: Failed to load package cache (the file may be corrupted ?).
+Please delete "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/data/cache/package_patterns_index/index_cache" and retry.
+If the problem persists, copy this error message and submit a bug report at https://github.com/nexB/scancode-toolkit/issues/
+Traceback (most recent call last):
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 256, in load_cache_file
+    return pickle.load(lfc)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 544, in _parse
+    code = _escape(source, this, state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 443, in _escape
+    raise source.error("bad escape %s" % escape, len(escape))
+re.error: bad escape \z at position 27
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 93, in load_or_build
+    return load_cache_file(cache_file)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 264, in load_cache_file
+    raise Exception(msg) from e
+Exception: ERROR: Failed to load package cache (the file may be corrupted ?).
+Please delete "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/data/cache/package_patterns_index/index_cache" and retry.
+If the problem persists, copy this error message and submit a bug report at https://github.com/nexB/scancode-toolkit/issues/
+
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+Inconsistent Package cache: rebuilding index.
+ERROR: Failed to load package cache (the file may be corrupted ?).
+Please delete "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/data/cache/package_patterns_index/index_cache" and retry.
+If the problem persists, copy this error message and submit a bug report at https://github.com/nexB/scancode-toolkit/issues/
+Traceback (most recent call last):
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 256, in load_cache_file
+    return pickle.load(lfc)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 544, in _parse
+    code = _escape(source, this, state)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/re/_parser.py", line 443, in _escape
+    raise source.error("bad escape %s" % escape, len(escape))
+re.error: bad escape \z at position 27
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 93, in load_or_build
+    return load_cache_file(cache_file)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/cache.py", line 264, in load_cache_file
+    raise Exception(msg) from e
+Exception: ERROR: Failed to load package cache (the file may be corrupted ?).
+Please delete "/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/packagedcode/data/cache/package_patterns_index/index_cache" and retry.
+If the problem persists, copy this error message and submit a bug report at https://github.com/nexB/scancode-toolkit/issues/
+
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+/Users/mike/Desktop/flarum-sbom/tools/sc-venv/lib/python3.12/site-packages/extractcode/libarchive2.py:108: UserWarning: Using "libarchive" library found in a system location. Install instead a extractcode-libarchive plugin for best support.
+  warnings.warn(
+Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+Scanning done.
+Summary:        info, packages, licenses, copyrights with 4 process(es)
+Errors count:   0
+Scan Speed:     2.34 files/sec. 12.02 KB/sec.
+Initial counts: 13549 resource(s): 11409 file(s) and 2140 directorie(s) 
+Final counts:   13549 resource(s): 11409 file(s) and 2140 directorie(s) for 57.32 MB
+Timings:
+  scan_start: 2026-12-09T130409.821388
+  scan_end:   2026-12-09T142538.138768
+  setup_scan:licenses: 0.99s
+  setup: 0.99s
+  inventory: 1.12s
+  scan:packages: 589.50s
+  scan:licenses: 1.11s
+  scan: 4884.55s
+  output:json-pp: 1.35s
+  output:spdx-tv: 1.55s
+  output: 2.92s
+  total: 4891.41s
+Removing temporary files...done.
+real 4892.72
+user 1323.76
+sys 16.54
+exit=0

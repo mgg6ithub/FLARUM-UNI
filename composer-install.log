@@ -1,0 +1,518 @@
+No composer.lock file present. Updating dependencies to latest instead of installing from lock file. See https://getcomposer.org/install for more information.
+Loading composer repositories with package information
+Updating dependencies
+Lock file operations: 168 installs, 0 updates, 0 removals
+  - Locking asispts/http-accept (v1.0.0)
+  - Locking axy/backtrace (3.0.1)
+  - Locking axy/codecs-base64vlq (2.0.1)
+  - Locking axy/errors (3.0.1)
+  - Locking axy/sourcemap (1.1.1)
+  - Locking bitworking/mimeparse (2.3.0)
+  - Locking brick/math (1.0.0)
+  - Locking carbonphp/carbon-doctrine-types (2.1.1)
+  - Locking dflydev/dot-access-data (v3.0.3)
+  - Locking dflydev/fig-cookies (v3.2.0)
+  - Locking doctrine/dbal (3.10.7)
+  - Locking doctrine/deprecations (1.2.0)
+  - Locking doctrine/event-manager (2.1.1)
+  - Locking doctrine/inflector (2.1.1)
+  - Locking doctrine/lexer (3.0.3)
+  - Locking dragonmantank/cron-expression (v3.6.1)
+  - Locking egulias/email-validator (4.0.5)
+  - Locking evenement/evenement (v3.0.2)
+  - Locking fakerphp/faker (v1.24.1)
+  - Locking fig/http-message-util (1.1.5)
+  - Locking filp/whoops (2.19.4)
+  - Locking flarum/approval (v2.0.1)
+  - Locking flarum/audit (v2.0.2)
+  - Locking flarum/bbcode (v2.0.1)
+  - Locking flarum/core (v2.0.2)
+  - Locking flarum/deck (v2.0.2)
+  - Locking flarum/emoji (v2.0.1)
+  - Locking flarum/flags (v2.0.1)
+  - Locking flarum/font-awesome (7.3.1)
+  - Locking flarum/gdpr (v2.0.1)
+  - Locking flarum/json-api-server (0.1.3)
+  - Locking flarum/lang-english (v2.0.0)
+  - Locking flarum/likes (v2.0.2)
+  - Locking flarum/lock (v2.0.1)
+  - Locking flarum/markdown (v2.0.1)
+  - Locking flarum/mentions (v2.0.3)
+  - Locking flarum/messages (v2.0.2)
+  - Locking flarum/nicknames (v2.0.1)
+  - Locking flarum/realtime (v2.0.3)
+  - Locking flarum/statistics (v2.0.1)
+  - Locking flarum/sticky (v2.0.2)
+  - Locking flarum/subscriptions (v2.0.1)
+  - Locking flarum/suspend (v2.0.2)
+  - Locking flarum/tags (v2.0.2)
+  - Locking franzl/whoops-middleware (2.0.0)
+  - Locking guzzlehttp/guzzle (7.17.4)
+  - Locking guzzlehttp/promises (2.6.2)
+  - Locking guzzlehttp/psr7 (2.13.7)
+  - Locking illuminate/bus (v13.46.0)
+  - Locking illuminate/cache (v13.46.0)
+  - Locking illuminate/collections (v13.46.0)
+  - Locking illuminate/conditionable (v13.46.0)
+  - Locking illuminate/config (v13.46.0)
+  - Locking illuminate/console (v13.46.0)
+  - Locking illuminate/container (v13.46.0)
+  - Locking illuminate/contracts (v13.46.0)
+  - Locking illuminate/database (v13.46.0)
+  - Locking illuminate/events (v13.46.0)
+  - Locking illuminate/filesystem (v13.46.0)
+  - Locking illuminate/hashing (v13.46.0)
+  - Locking illuminate/macroable (v13.46.0)
+  - Locking illuminate/mail (v13.46.0)
+  - Locking illuminate/pipeline (v13.46.0)
+  - Locking illuminate/queue (v13.46.0)
+  - Locking illuminate/reflection (v13.46.0)
+  - Locking illuminate/session (v13.46.0)
+  - Locking illuminate/support (v13.46.0)
+  - Locking illuminate/translation (v13.46.0)
+  - Locking illuminate/validation (v13.46.0)
+  - Locking illuminate/view (v13.46.0)
+  - Locking intervention/gif (4.2.4)
+  - Locking intervention/image (3.11.10)
+  - Locking jaybizzle/crawler-detect (v1.4.3)
+  - Locking jenssegers/agent (v2.6.4)
+  - Locking laminas/laminas-diactoros (3.10.1)
+  - Locking laminas/laminas-escaper (2.19.0)
+  - Locking laminas/laminas-httphandlerrunner (2.15.0)
+  - Locking laminas/laminas-stratigility (3.14.1)
+  - Locking laravel/prompts (v0.3.29)
+  - Locking laravel/serializable-closure (v2.2.0)
+  - Locking league/commonmark (2.10.11)
+  - Locking league/config (v1.2.0)
+  - Locking league/flysystem (3.36.0)
+  - Locking league/flysystem-local (3.35.3)
+  - Locking league/flysystem-memory (3.31.0)
+  - Locking league/mime-type-detection (1.17.0)
+  - Locking matthiasmullie/minify (1.3.76)
+  - Locking matthiasmullie/path-converter (1.1.3)
+  - Locking middlewares/base-path (v2.2.0)
+  - Locking middlewares/base-path-router (v2.1.0)
+  - Locking middlewares/request-handler (v2.1.0)
+  - Locking middlewares/utils (v3.3.0)
+  - Locking mobiledetect/mobiledetectlib (2.8.47)
+  - Locking monolog/monolog (3.13.0)
+  - Locking nelexa/zip (4.1.0)
+  - Locking nesbot/carbon (3.15.2)
+  - Locking nette/schema (v1.4.0)
+  - Locking nette/utils (v4.1.6)
+  - Locking nikic/fast-route (1.4.0)
+  - Locking nikic/php-parser (v5.10.0)
+  - Locking nunomaduro/termwind (v2.4.1)
+  - Locking nyholm/psr7 (1.8.3)
+  - Locking plesk/ratchetphp (v1.0.4)
+  - Locking psr/cache (3.0.0)
+  - Locking psr/clock (1.0.0)
+  - Locking psr/container (2.0.2)
+  - Locking psr/event-dispatcher (1.0.0)
+  - Locking psr/http-client (1.0.3)
+  - Locking psr/http-factory (1.1.0)
+  - Locking psr/http-message (1.1)
+  - Locking psr/http-server-handler (1.0.2)
+  - Locking psr/http-server-middleware (1.0.2)
+  - Locking psr/log (3.0.2)
+  - Locking psr/simple-cache (3.0.0)
+  - Locking psy/psysh (v0.12.24)
+  - Locking pusher/pusher-php-server (7.3.0)
+  - Locking ralouphie/getallheaders (3.0.3)
+  - Locking ramsey/collection (2.1.1)
+  - Locking ramsey/uuid (4.10.0)
+  - Locking ratchet/rfc6455 (v0.3.1)
+  - Locking react/cache (v1.2.0)
+  - Locking react/dns (v1.14.0)
+  - Locking react/event-loop (v1.6.0)
+  - Locking react/promise (v3.3.0)
+  - Locking react/socket (v1.17.0)
+  - Locking react/stream (v1.4.0)
+  - Locking s9e/regexp-builder (1.4.6)
+  - Locking s9e/sweetdom (3.4.1)
+  - Locking s9e/text-formatter (2.19.3)
+  - Locking symfony/clock (v8.2.0)
+  - Locking symfony/config (v7.4.24)
+  - Locking symfony/console (v7.4.24)
+  - Locking symfony/css-selector (v8.2.0)
+  - Locking symfony/deprecation-contracts (v3.8.1)
+  - Locking symfony/event-dispatcher (v7.4.17)
+  - Locking symfony/event-dispatcher-contracts (v3.8.1)
+  - Locking symfony/filesystem (v8.2.0)
+  - Locking symfony/finder (v8.2.0)
+  - Locking symfony/http-client (v7.4.25)
+  - Locking symfony/http-client-contracts (v3.8.1)
+  - Locking symfony/http-foundation (v7.4.25)
+  - Locking symfony/mailer (v8.1.12)
+  - Locking symfony/mailgun-mailer (v7.4.25)
+  - Locking symfony/mime (v7.4.24)
+  - Locking symfony/polyfill-ctype (v1.37.0)
+  - Locking symfony/polyfill-intl-grapheme (v1.44.1)
+  - Locking symfony/polyfill-intl-idn (v1.43.0)
+  - Locking symfony/polyfill-intl-messageformatter (v1.44.1)
+  - Locking symfony/polyfill-intl-normalizer (v1.43.0)
+  - Locking symfony/polyfill-mbstring (v1.44.1)
+  - Locking symfony/polyfill-php80 (v1.43.0)
+  - Locking symfony/polyfill-php83 (v1.44.1)
+  - Locking symfony/polyfill-php84 (v1.43.0)
+  - Locking symfony/polyfill-php85 (v1.44.0)
+  - Locking symfony/polyfill-php86 (v1.44.1)
+  - Locking symfony/polyfill-time (v1.42.0)
+  - Locking symfony/postmark-mailer (v7.4.24)
+  - Locking symfony/process (v8.2.0)
+  - Locking symfony/routing (v7.4.24)
+  - Locking symfony/service-contracts (v3.8.1)
+  - Locking symfony/string (v8.2.0)
+  - Locking symfony/translation (v7.4.24)
+  - Locking symfony/translation-contracts (v2.5.4)
+  - Locking symfony/var-dumper (v8.1.12)
+  - Locking symfony/yaml (v7.4.25)
+  - Locking tijsverkoyen/css-to-inline-styles (v2.4.0)
+  - Locking voku/portable-ascii (2.1.1)
+  - Locking wikimedia/less.php (v5.5.2)
+Writing lock file
+Installing dependencies from lock file (including require-dev)
+Package operations: 168 installs, 0 updates, 0 removals
+  - Downloading axy/backtrace (3.0.1)
+  - Downloading axy/errors (3.0.1)
+  - Downloading axy/codecs-base64vlq (2.0.1)
+  - Downloading axy/sourcemap (1.1.1)
+  - Downloading bitworking/mimeparse (2.3.0)
+  - Downloading psr/http-message (1.1)
+  - Downloading dflydev/fig-cookies (v3.2.0)
+  - Downloading psr/log (3.0.2)
+  - Downloading psr/cache (3.0.0)
+  - Downloading doctrine/event-manager (2.1.1)
+  - Downloading doctrine/deprecations (1.2.0)
+  - Downloading doctrine/dbal (3.10.7)
+  - Downloading doctrine/lexer (3.0.3)
+  - Downloading dragonmantank/cron-expression (v3.6.1)
+  - Downloading symfony/deprecation-contracts (v3.8.1)
+  - Downloading psr/container (2.0.2)
+  - Downloading fakerphp/faker (v1.24.1)
+  - Downloading wikimedia/less.php (v5.5.2)
+  - Downloading symfony/polyfill-ctype (v1.37.0)
+  - Downloading symfony/yaml (v7.4.25)
+  - Downloading symfony/translation-contracts (v2.5.4)
+  - Downloading symfony/polyfill-mbstring (v1.44.1)
+  - Downloading symfony/translation (v7.4.24)
+  - Downloading symfony/service-contracts (v3.8.1)
+  - Downloading symfony/polyfill-intl-normalizer (v1.43.0)
+  - Downloading symfony/polyfill-intl-idn (v1.43.0)
+  - Downloading symfony/mime (v7.4.24)
+  - Downloading psr/event-dispatcher (1.0.0)
+  - Downloading symfony/event-dispatcher-contracts (v3.8.1)
+  - Downloading symfony/event-dispatcher (v7.4.17)
+  - Downloading egulias/email-validator (4.0.5)
+  - Downloading symfony/mailer (v8.1.12)
+  - Downloading symfony/postmark-mailer (v7.4.24)
+  - Downloading symfony/polyfill-intl-messageformatter (v1.44.1)
+  - Downloading symfony/mailgun-mailer (v7.4.25)
+  - Downloading symfony/polyfill-php83 (v1.44.1)
+  - Downloading symfony/http-client-contracts (v3.8.1)
+  - Downloading symfony/http-client (v7.4.25)
+  - Downloading symfony/polyfill-intl-grapheme (v1.44.1)
+  - Downloading symfony/string (v8.2.0)
+  - Downloading symfony/console (v7.4.24)
+  - Downloading symfony/filesystem (v8.2.0)
+  - Downloading symfony/config (v7.4.24)
+  - Downloading s9e/sweetdom (3.4.1)
+  - Downloading s9e/regexp-builder (1.4.6)
+  - Downloading s9e/text-formatter (2.19.3)
+  - Downloading symfony/var-dumper (v8.1.12)
+  - Downloading nikic/php-parser (v5.10.0)
+  - Downloading psy/psysh (v0.12.24)
+  - Downloading psr/http-server-handler (1.0.2)
+  - Downloading psr/http-server-middleware (1.0.2)
+  - Downloading nikic/fast-route (1.4.0)
+  - Downloading symfony/polyfill-time (v1.42.0)
+  - Downloading psr/clock (1.0.0)
+  - Downloading symfony/clock (v8.2.0)
+  - Downloading carbonphp/carbon-doctrine-types (2.1.1)
+  - Downloading nesbot/carbon (3.15.2)
+  - Downloading monolog/monolog (3.13.0)
+  - Downloading psr/http-factory (1.1.0)
+  - Downloading middlewares/utils (v3.3.0)
+  - Downloading middlewares/request-handler (v2.1.0)
+  - Downloading middlewares/base-path-router (v2.1.0)
+  - Downloading middlewares/base-path (v2.2.0)
+  - Downloading matthiasmullie/path-converter (1.1.3)
+  - Downloading matthiasmullie/minify (1.3.76)
+  - Downloading league/mime-type-detection (1.17.0)
+  - Downloading league/flysystem (3.36.0)
+  - Downloading league/flysystem-local (3.35.3)
+  - Downloading league/flysystem-memory (3.31.0)
+  - Downloading laminas/laminas-escaper (2.19.0)
+  - Downloading fig/http-message-util (1.1.5)
+  - Downloading laminas/laminas-stratigility (3.14.1)
+  - Downloading symfony/polyfill-php80 (v1.43.0)
+  - Downloading ralouphie/getallheaders (3.0.3)
+  - Downloading guzzlehttp/psr7 (2.13.7)
+  - Downloading laminas/laminas-diactoros (3.10.1)
+  - Downloading nyholm/psr7 (1.8.3)
+  - Downloading laminas/laminas-httphandlerrunner (2.15.0)
+  - Downloading mobiledetect/mobiledetectlib (2.8.47)
+  - Downloading jaybizzle/crawler-detect (v1.4.3)
+  - Downloading jenssegers/agent (v2.6.4)
+  - Downloading intervention/gif (4.2.4)
+  - Downloading intervention/image (3.11.10)
+  - Downloading voku/portable-ascii (2.1.1)
+  - Downloading symfony/polyfill-php85 (v1.44.0)
+  - Downloading psr/simple-cache (3.0.0)
+  - Downloading illuminate/contracts (v13.46.0)
+  - Downloading symfony/polyfill-php86 (v1.44.1)
+  - Downloading symfony/polyfill-php84 (v1.43.0)
+  - Downloading illuminate/macroable (v13.46.0)
+  - Downloading illuminate/conditionable (v13.46.0)
+  - Downloading illuminate/collections (v13.46.0)
+  - Downloading illuminate/reflection (v13.46.0)
+  - Downloading doctrine/inflector (2.1.1)
+  - Downloading illuminate/support (v13.46.0)
+  - Downloading symfony/finder (v8.2.0)
+  - Downloading illuminate/filesystem (v13.46.0)
+  - Downloading illuminate/container (v13.46.0)
+  - Downloading illuminate/pipeline (v13.46.0)
+  - Downloading illuminate/bus (v13.46.0)
+  - Downloading illuminate/events (v13.46.0)
+  - Downloading illuminate/view (v13.46.0)
+  - Downloading symfony/http-foundation (v7.4.25)
+  - Downloading illuminate/translation (v13.46.0)
+  - Downloading brick/math (1.0.0)
+  - Downloading illuminate/validation (v13.46.0)
+  - Downloading illuminate/session (v13.46.0)
+  - Downloading symfony/process (v8.2.0)
+  - Downloading ramsey/collection (2.1.1)
+  - Downloading ramsey/uuid (4.10.0)
+  - Downloading laravel/serializable-closure (v2.2.0)
+  - Downloading illuminate/database (v13.46.0)
+  - Downloading nunomaduro/termwind (v2.4.1)
+  - Downloading laravel/prompts (v0.3.29)
+  - Downloading illuminate/console (v13.46.0)
+  - Downloading illuminate/queue (v13.46.0)
+  - Downloading symfony/css-selector (v8.2.0)
+  - Downloading tijsverkoyen/css-to-inline-styles (v2.4.0)
+  - Downloading nette/utils (v4.1.6)
+  - Downloading nette/schema (v1.4.0)
+  - Downloading dflydev/dot-access-data (v3.0.3)
+  - Downloading league/config (v1.2.0)
+  - Downloading league/commonmark (2.10.11)
+  - Downloading illuminate/mail (v13.46.0)
+  - Downloading illuminate/hashing (v13.46.0)
+  - Downloading illuminate/config (v13.46.0)
+  - Downloading illuminate/cache (v13.46.0)
+  - Downloading psr/http-client (1.0.3)
+  - Downloading guzzlehttp/promises (2.6.2)
+  - Downloading guzzlehttp/guzzle (7.17.4)
+  - Downloading filp/whoops (2.19.4)
+  - Downloading franzl/whoops-middleware (2.0.0)
+  - Downloading asispts/http-accept (v1.0.0)
+  - Downloading flarum/json-api-server (0.1.3)
+  - Downloading flarum/font-awesome (7.3.1)
+  - Downloading flarum/core (v2.0.2)
+  - Downloading flarum/flags (v2.0.1)
+  - Downloading flarum/approval (v2.0.1)
+  - Downloading flarum/audit (v2.0.2)
+  - Downloading flarum/bbcode (v2.0.1)
+  - Downloading flarum/deck (v2.0.2)
+  - Downloading flarum/emoji (v2.0.1)
+  - Downloading nelexa/zip (4.1.0)
+  - Downloading flarum/gdpr (v2.0.1)
+  - Downloading flarum/lang-english (v2.0.0)
+  - Downloading flarum/likes (v2.0.2)
+  - Downloading flarum/lock (v2.0.1)
+  - Downloading flarum/markdown (v2.0.1)
+  - Downloading flarum/mentions (v2.0.3)
+  - Downloading flarum/messages (v2.0.2)
+  - Downloading flarum/nicknames (v2.0.1)
+  - Downloading pusher/pusher-php-server (7.3.0)
+  - Downloading symfony/routing (v7.4.24)
+  - Downloading react/event-loop (v1.6.0)
+  - Downloading evenement/evenement (v3.0.2)
+  - Downloading react/stream (v1.4.0)
+  - Downloading react/promise (v3.3.0)
+  - Downloading react/cache (v1.2.0)
+  - Downloading react/dns (v1.14.0)
+  - Downloading react/socket (v1.17.0)
+  - Downloading ratchet/rfc6455 (v0.3.1)
+  - Downloading plesk/ratchetphp (v1.0.4)
+  - Downloading flarum/realtime (v2.0.3)
+  - Downloading flarum/statistics (v2.0.1)
+  - Downloading flarum/sticky (v2.0.2)
+  - Downloading flarum/subscriptions (v2.0.1)
+  - Downloading flarum/suspend (v2.0.2)
+  - Downloading flarum/tags (v2.0.2)
+  - Installing axy/backtrace (3.0.1): Extracting archive
+  - Installing axy/errors (3.0.1): Extracting archive
+  - Installing axy/codecs-base64vlq (2.0.1): Extracting archive
+  - Installing axy/sourcemap (1.1.1): Extracting archive
+  - Installing bitworking/mimeparse (2.3.0): Extracting archive
+  - Installing psr/http-message (1.1): Extracting archive
+  - Installing dflydev/fig-cookies (v3.2.0): Extracting archive
+  - Installing psr/log (3.0.2): Extracting archive
+  - Installing psr/cache (3.0.0): Extracting archive
+  - Installing doctrine/event-manager (2.1.1): Extracting archive
+  - Installing doctrine/deprecations (1.2.0): Extracting archive
+  - Installing doctrine/dbal (3.10.7): Extracting archive
+  - Installing doctrine/lexer (3.0.3): Extracting archive
+  - Installing dragonmantank/cron-expression (v3.6.1): Extracting archive
+  - Installing symfony/deprecation-contracts (v3.8.1): Extracting archive
+  - Installing psr/container (2.0.2): Extracting archive
+  - Installing fakerphp/faker (v1.24.1): Extracting archive
+  - Installing wikimedia/less.php (v5.5.2): Extracting archive
+  - Installing symfony/polyfill-ctype (v1.37.0): Extracting archive
+  - Installing symfony/yaml (v7.4.25): Extracting archive
+  - Installing symfony/translation-contracts (v2.5.4): Extracting archive
+  - Installing symfony/polyfill-mbstring (v1.44.1): Extracting archive
+  - Installing symfony/translation (v7.4.24): Extracting archive
+  - Installing symfony/service-contracts (v3.8.1): Extracting archive
+  - Installing symfony/polyfill-intl-normalizer (v1.43.0): Extracting archive
+  - Installing symfony/polyfill-intl-idn (v1.43.0): Extracting archive
+  - Installing symfony/mime (v7.4.24): Extracting archive
+  - Installing psr/event-dispatcher (1.0.0): Extracting archive
+  - Installing symfony/event-dispatcher-contracts (v3.8.1): Extracting archive
+  - Installing symfony/event-dispatcher (v7.4.17): Extracting archive
+  - Installing egulias/email-validator (4.0.5): Extracting archive
+  - Installing symfony/mailer (v8.1.12): Extracting archive
+  - Installing symfony/postmark-mailer (v7.4.24): Extracting archive
+  - Installing symfony/polyfill-intl-messageformatter (v1.44.1): Extracting archive
+  - Installing symfony/mailgun-mailer (v7.4.25): Extracting archive
+  - Installing symfony/polyfill-php83 (v1.44.1): Extracting archive
+  - Installing symfony/http-client-contracts (v3.8.1): Extracting archive
+  - Installing symfony/http-client (v7.4.25): Extracting archive
+  - Installing symfony/polyfill-intl-grapheme (v1.44.1): Extracting archive
+  - Installing symfony/string (v8.2.0): Extracting archive
+  - Installing symfony/console (v7.4.24): Extracting archive
+  - Installing symfony/filesystem (v8.2.0): Extracting archive
+  - Installing symfony/config (v7.4.24): Extracting archive
+  - Installing s9e/sweetdom (3.4.1): Extracting archive
+  - Installing s9e/regexp-builder (1.4.6): Extracting archive
+  - Installing s9e/text-formatter (2.19.3): Extracting archive
+  - Installing symfony/var-dumper (v8.1.12): Extracting archive
+  - Installing nikic/php-parser (v5.10.0): Extracting archive
+  - Installing psy/psysh (v0.12.24): Extracting archive
+  - Installing psr/http-server-handler (1.0.2): Extracting archive
+  - Installing psr/http-server-middleware (1.0.2): Extracting archive
+  - Installing nikic/fast-route (1.4.0): Extracting archive
+  - Installing symfony/polyfill-time (v1.42.0): Extracting archive
+  - Installing psr/clock (1.0.0): Extracting archive
+  - Installing symfony/clock (v8.2.0): Extracting archive
+  - Installing carbonphp/carbon-doctrine-types (2.1.1): Extracting archive
+  - Installing nesbot/carbon (3.15.2): Extracting archive
+  - Installing monolog/monolog (3.13.0): Extracting archive
+  - Installing psr/http-factory (1.1.0): Extracting archive
+  - Installing middlewares/utils (v3.3.0): Extracting archive
+  - Installing middlewares/request-handler (v2.1.0): Extracting archive
+  - Installing middlewares/base-path-router (v2.1.0): Extracting archive
+  - Installing middlewares/base-path (v2.2.0): Extracting archive
+  - Installing matthiasmullie/path-converter (1.1.3): Extracting archive
+  - Installing matthiasmullie/minify (1.3.76): Extracting archive
+  - Installing league/mime-type-detection (1.17.0): Extracting archive
+  - Installing league/flysystem (3.36.0): Extracting archive
+  - Installing league/flysystem-local (3.35.3): Extracting archive
+  - Installing league/flysystem-memory (3.31.0): Extracting archive
+  - Installing laminas/laminas-escaper (2.19.0): Extracting archive
+  - Installing fig/http-message-util (1.1.5): Extracting archive
+  - Installing laminas/laminas-stratigility (3.14.1): Extracting archive
+  - Installing symfony/polyfill-php80 (v1.43.0): Extracting archive
+  - Installing ralouphie/getallheaders (3.0.3): Extracting archive
+  - Installing guzzlehttp/psr7 (2.13.7): Extracting archive
+  - Installing laminas/laminas-diactoros (3.10.1): Extracting archive
+  - Installing nyholm/psr7 (1.8.3): Extracting archive
+  - Installing laminas/laminas-httphandlerrunner (2.15.0): Extracting archive
+  - Installing mobiledetect/mobiledetectlib (2.8.47): Extracting archive
+  - Installing jaybizzle/crawler-detect (v1.4.3): Extracting archive
+  - Installing jenssegers/agent (v2.6.4): Extracting archive
+  - Installing intervention/gif (4.2.4): Extracting archive
+  - Installing intervention/image (3.11.10): Extracting archive
+  - Installing voku/portable-ascii (2.1.1): Extracting archive
+  - Installing symfony/polyfill-php85 (v1.44.0): Extracting archive
+  - Installing psr/simple-cache (3.0.0): Extracting archive
+  - Installing illuminate/contracts (v13.46.0): Extracting archive
+  - Installing symfony/polyfill-php86 (v1.44.1): Extracting archive
+  - Installing symfony/polyfill-php84 (v1.43.0): Extracting archive
+  - Installing illuminate/macroable (v13.46.0): Extracting archive
+  - Installing illuminate/conditionable (v13.46.0): Extracting archive
+  - Installing illuminate/collections (v13.46.0): Extracting archive
+  - Installing illuminate/reflection (v13.46.0): Extracting archive
+  - Installing doctrine/inflector (2.1.1): Extracting archive
+  - Installing illuminate/support (v13.46.0): Extracting archive
+  - Installing symfony/finder (v8.2.0): Extracting archive
+  - Installing illuminate/filesystem (v13.46.0): Extracting archive
+  - Installing illuminate/container (v13.46.0): Extracting archive
+  - Installing illuminate/pipeline (v13.46.0): Extracting archive
+  - Installing illuminate/bus (v13.46.0): Extracting archive
+  - Installing illuminate/events (v13.46.0): Extracting archive
+  - Installing illuminate/view (v13.46.0): Extracting archive
+  - Installing symfony/http-foundation (v7.4.25): Extracting archive
+  - Installing illuminate/translation (v13.46.0): Extracting archive
+  - Installing brick/math (1.0.0): Extracting archive
+  - Installing illuminate/validation (v13.46.0): Extracting archive
+  - Installing illuminate/session (v13.46.0): Extracting archive
+  - Installing symfony/process (v8.2.0): Extracting archive
+  - Installing ramsey/collection (2.1.1): Extracting archive
+  - Installing ramsey/uuid (4.10.0): Extracting archive
+  - Installing laravel/serializable-closure (v2.2.0): Extracting archive
+  - Installing illuminate/database (v13.46.0): Extracting archive
+  - Installing nunomaduro/termwind (v2.4.1): Extracting archive
+  - Installing laravel/prompts (v0.3.29): Extracting archive
+  - Installing illuminate/console (v13.46.0): Extracting archive
+  - Installing illuminate/queue (v13.46.0): Extracting archive
+  - Installing symfony/css-selector (v8.2.0): Extracting archive
+  - Installing tijsverkoyen/css-to-inline-styles (v2.4.0): Extracting archive
+  - Installing nette/utils (v4.1.6): Extracting archive
+  - Installing nette/schema (v1.4.0): Extracting archive
+  - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+  - Installing league/config (v1.2.0): Extracting archive
+  - Installing league/commonmark (2.10.11): Extracting archive
+  - Installing illuminate/mail (v13.46.0): Extracting archive
+  - Installing illuminate/hashing (v13.46.0): Extracting archive
+  - Installing illuminate/config (v13.46.0): Extracting archive
+  - Installing illuminate/cache (v13.46.0): Extracting archive
+  - Installing psr/http-client (1.0.3): Extracting archive
+  - Installing guzzlehttp/promises (2.6.2): Extracting archive
+  - Installing guzzlehttp/guzzle (7.17.4): Extracting archive
+  - Installing filp/whoops (2.19.4): Extracting archive
+  - Installing franzl/whoops-middleware (2.0.0): Extracting archive
+  - Installing asispts/http-accept (v1.0.0): Extracting archive
+  - Installing flarum/json-api-server (0.1.3): Extracting archive
+  - Installing flarum/font-awesome (7.3.1): Extracting archive
+  - Installing flarum/core (v2.0.2): Extracting archive
+  - Installing flarum/flags (v2.0.1): Extracting archive
+  - Installing flarum/approval (v2.0.1): Extracting archive
+  - Installing flarum/audit (v2.0.2): Extracting archive
+  - Installing flarum/bbcode (v2.0.1): Extracting archive
+  - Installing flarum/deck (v2.0.2): Extracting archive
+  - Installing flarum/emoji (v2.0.1): Extracting archive
+  - Installing nelexa/zip (4.1.0): Extracting archive
+  - Installing flarum/gdpr (v2.0.1): Extracting archive
+  - Installing flarum/lang-english (v2.0.0): Extracting archive
+  - Installing flarum/likes (v2.0.2): Extracting archive
+  - Installing flarum/lock (v2.0.1): Extracting archive
+  - Installing flarum/markdown (v2.0.1): Extracting archive
+  - Installing flarum/mentions (v2.0.3): Extracting archive
+  - Installing flarum/messages (v2.0.2): Extracting archive
+  - Installing flarum/nicknames (v2.0.1): Extracting archive
+  - Installing pusher/pusher-php-server (7.3.0): Extracting archive
+  - Installing symfony/routing (v7.4.24): Extracting archive
+  - Installing react/event-loop (v1.6.0): Extracting archive
+  - Installing evenement/evenement (v3.0.2): Extracting archive
+  - Installing react/stream (v1.4.0): Extracting archive
+  - Installing react/promise (v3.3.0): Extracting archive
+  - Installing react/cache (v1.2.0): Extracting archive
+  - Installing react/dns (v1.14.0): Extracting archive
+  - Installing react/socket (v1.17.0): Extracting archive
+  - Installing ratchet/rfc6455 (v0.3.1): Extracting archive
+  - Installing plesk/ratchetphp (v1.0.4): Extracting archive
+  - Installing flarum/realtime (v2.0.3): Extracting archive
+  - Installing flarum/statistics (v2.0.1): Extracting archive
+  - Installing flarum/sticky (v2.0.2): Extracting archive
+  - Installing flarum/subscriptions (v2.0.1): Extracting archive
+  - Installing flarum/suspend (v2.0.2): Extracting archive
+  - Installing flarum/tags (v2.0.2): Extracting archive
+40 package suggestions were added by new dependencies, use `composer suggest` to see details.
+Generating autoload files
+94 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+real 12.59
+user 2.67
+sys 4.77
